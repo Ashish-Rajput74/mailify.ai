@@ -1,0 +1,2 @@
+# mailify.ai
+automating emails..
